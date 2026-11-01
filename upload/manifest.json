@@ -19,10 +19,14 @@
     "web_routes": "web/config/routes.php",
     "migrations": "api/migration/",
     "assets": {
-        "js_routes": {"module-worksection-migration": "web/assets/js/worksection-migration.js"},
-        "css": ["web/assets/css/worksection-migration.css"]
+        "js_routes": {
+            "module-worksection-migration": "web/assets/js/worksection-migration.js"
+        },
+        "css": [
+            "web/assets/css/worksection-migration.css"
+        ]
     },
-    "hooks": {},
+    "hooks": [],
     "menu_items": [],
     "service_provider": "Module\\Crm\\WorksectionMigration\\WorksectionMigrationServiceProvider",
     "config_defaults": {
@@ -37,5 +41,6 @@
         "include_attachments_by_default": false,
         "include_time_records_by_default": true,
         "max_tasks_per_job": 0
-    }
+    },
+    "signature": "692371fab757561e9d94d476e6aad200a69bfaacd6a03a6fd70d98fc28203274"
 }
